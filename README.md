@@ -1,6 +1,6 @@
 Post-processing and figure generation code for:
 
-H. Williams and S. Andres Galindo-Torres, Emergent equilibrium in the force statistics of quasi-static granular packings
+H. Williams and S. Andres Galindo-Torres, Emergent equilibrium in the force statistics of quasi-static granular packings (submitted)
 
 The simulation output is archived on Zenodo:
 
